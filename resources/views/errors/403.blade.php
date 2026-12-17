@@ -1,0 +1,1 @@
+<x-error-page code="403" title="Akses Ditolak" :text="$exception->getMessage() ?: 'Anda tidak memiliki hak akses untuk membuka halaman ini.'" />

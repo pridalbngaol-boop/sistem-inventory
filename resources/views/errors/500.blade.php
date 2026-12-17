@@ -1,0 +1,1 @@
+<x-error-page code="500" title="Terjadi Kesalahan" text="Terjadi kesalahan pada server. Silakan coba lagi beberapa saat." />

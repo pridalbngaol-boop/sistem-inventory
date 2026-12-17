@@ -1,0 +1,1 @@
+<x-error-page code="419" title="Sesi Kedaluwarsa" text="Halaman sudah terlalu lama terbuka. Muat ulang halaman lalu coba lagi." />
